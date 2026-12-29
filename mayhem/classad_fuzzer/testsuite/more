@@ -1,0 +1,1 @@
+splitSlotName("slot1@host")[1] + formatTime(0, "%Y")

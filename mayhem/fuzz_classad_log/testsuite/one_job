@@ -1,0 +1,12 @@
+107 1 CurrentLogSeqNum 1700000000
+101 0.0 Header Machine
+103 0.0 NextClusterNum 2
+105 
+101 1.0 Job Machine
+103 1.0 Owner "bob"
+103 1.0 Cmd "/bin/sleep"
+103 1.0 Args "60"
+103 1.0 ProcId 0
+103 1.0 JobStatus 1
+103 1.0 Requirements (TARGET.Arch == "X86_64")
+106 

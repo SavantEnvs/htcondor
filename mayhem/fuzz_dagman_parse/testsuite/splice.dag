@@ -1,0 +1,13 @@
+SPLICE S1 inner.dag DIR sub
+JOB X x.sub
+PARENT X CHILD S1
+FINAL F final.sub
+DOT graph.dot UPDATE
+NODE_STATUS_FILE status.out 60
+JOBSTATE_LOG js.log
+SUBMIT-DESCRIPTION desc {
+  executable = /bin/true
+}
+JOB Y DESCRIPTION desc
+DATA dd data.sub
+SERVICE svc s.sub

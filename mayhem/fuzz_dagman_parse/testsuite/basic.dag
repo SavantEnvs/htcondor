@@ -1,0 +1,15 @@
+# diamond
+JOB A a.sub
+JOB B b.sub DIR sub
+JOB C c.sub NOOP
+JOB D d.sub
+PARENT A CHILD B C
+PARENT B C CHILD D
+RETRY A 3 UNLESS-EXIT 2
+SCRIPT PRE A pre.sh $JOB
+SCRIPT POST D post.sh $JOB $RETURN
+PRIORITY B 5
+CATEGORY C cat1
+MAXJOBS cat1 2
+VARS A key="value" other="x y"
+ABORT-DAG-ON D 3 RETURN 1

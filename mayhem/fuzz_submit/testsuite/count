@@ -1,0 +1,4 @@
+executable = /bin/sleep
+request_memory = 1GB
+my.Foo = "bar"
+queue 3

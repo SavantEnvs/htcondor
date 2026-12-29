@@ -1,0 +1,9 @@
+CONFIG dagman.config
+SET_JOB_ATTR foo = "bar"
+ENV SET a=b
+JOB N1 n.sub
+JOB N2 n.sub
+PARENT N1 CHILD N2
+RETRY ALL_NODES 2
+PRE_SKIP N1 4
+REJECT

@@ -1,0 +1,8 @@
+project: savantenvs/htcondor
+target: fuzz_dagman_parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dagman_parse/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dagman_parse @@
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/htcondor
+target: fuzz_submit
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_submit/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_submit
+    libfuzzer: true
+    timeout: 10

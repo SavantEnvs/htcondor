@@ -1,0 +1,9 @@
+project: savantenvs/htcondor
+target: fuzz_classad_formats
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_classad_formats/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_classad_formats
+    libfuzzer: true
+    timeout: 10

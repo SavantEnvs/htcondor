@@ -1,0 +1,1 @@
+ifThenElse(member(3, {1,2,3}), [x = 1].x, error)

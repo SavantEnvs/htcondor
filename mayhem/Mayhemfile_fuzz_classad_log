@@ -1,0 +1,8 @@
+project: savantenvs/htcondor
+target: fuzz_classad_log
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_classad_log/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_classad_log @@
+    timeout: 10

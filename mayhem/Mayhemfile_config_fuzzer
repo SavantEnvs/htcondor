@@ -1,0 +1,10 @@
+project: savantenvs/htcondor
+target: config_fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/config_fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/config_fuzzer
+    libfuzzer: true
+    dictionary: /mayhem/mayhem/config_fuzzer/config_fuzzer.dict
+    timeout: 10
